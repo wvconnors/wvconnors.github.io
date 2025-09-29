@@ -1,9 +1,215 @@
 <!DOCTYPE html>
- <html>
- <head>
-  <title>A site is birthed</title>
- </head>
- <body>
-  "Hello world! More coming soon"
-</body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal website for Will – a software engineer based in New York."
+    />
+    <title>Will's Portfolio</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-dxvkH6t7D2rmLhHUoIyDbNTm052AVmLea1CvEyz9VYEU3I9u37G2lLC7UyazGdEJL6PPGb9Ii2Rq+Pev72tU2g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+      <div class="container nav-wrapper">
+        <div class="logo">
+          <a href="#home">Will</a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="primary-text">Will</span></h1>
+          <h2 class="typed-text"></h2>
+          <p class="tagline">
+            I build elegant and efficient solutions for web and cloud.
+          </p>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+        <div class="hero-image">
+          <img src="assets/hero.png" alt="Hero illustration" />
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>
+            I’m a software engineer based in New York who loves to craft clean,
+            scalable, and user‑centric applications. With experience spanning
+            frontend and backend development, I enjoy turning complex problems
+            into simple, beautiful solutions. When I’m not coding, you’ll find
+            me exploring new technologies, contributing to open source, or
+            reading about the latest in tech.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3><i class="fas fa-code"></i> Languages</h3>
+            <ul>
+              <li>Python</li>
+              <li>JavaScript / TypeScript</li>
+              <li>Java</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-laptop-code"></i> Frameworks</h3>
+            <ul>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Django</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-database"></i> Databases</h3>
+            <ul>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-tools"></i> Tools</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>Docker</li>
+              <li>AWS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <div class="project-card">
+            <div class="card-image">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3>Project One</h3>
+            <p>
+              Brief description of the project, highlighting the problem it
+              solves and key technologies used.
+            </p>
+            <div class="card-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <!-- Project Card 2 -->
+          <div class="project-card">
+            <div class="card-image">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3>Project Two</h3>
+            <p>
+              Brief description of another project with unique features and
+              outcomes.
+            </p>
+            <div class="card-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <!-- Project Card 3 -->
+          <div class="project-card">
+            <div class="card-image">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h3>Project Three</h3>
+            <p>
+              Brief description of a third project. Replace this with your own
+              project details.
+            </p>
+            <div class="card-links">
+              <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <h2>Resume</h2>
+        <p>
+          You can download my resume in PDF format below. Feel free to get in
+          touch if you have any questions!
+        </p>
+        <a href="assets/resume.pdf" class="btn btn-secondary" download
+          >Download Resume</a
+        >
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>
+          I’m always open to discussing new opportunities, collaborative
+          projects, or just chatting about technology. Reach out via email or
+          connect with me on social platforms.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:your.email@example.com" class="contact-item"
+            ><i class="fas fa-envelope"></i> Email</a
+          >
+          <a href="https://github.com/your-username" target="_blank" class="contact-item"
+            ><i class="fab fa-github"></i> GitHub</a
+          >
+          <a href="https://linkedin.com/in/your-profile" target="_blank" class="contact-item"
+            ><i class="fab fa-linkedin"></i> LinkedIn</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Will. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
 </html>
